@@ -1,6 +1,6 @@
 name = Proxy
 # Source: ruleset/proxy.txt
-# Rules: 27292
+# Rules: 27293
 
 2, 1password.drift.click
 2, 3dns-1.adobe.com
@@ -21755,6 +21755,7 @@ name = Proxy
 2, snjulebu.com
 2, snk-corp.co.jp
 2, snk-corp.info
+2, snkesports.com
 2, snkplaymore.info
 2, snmc.io
 2, snow.me
