@@ -1,6 +1,6 @@
 name = Proxy
 # Source: ruleset/proxy.txt
-# Rules: 27293
+# Rules: 27290
 
 2, 1password.drift.click
 2, 3dns-1.adobe.com
@@ -51,7 +51,6 @@ name = Proxy
 2, apkmirror.disqus.com
 2, apl-hamivideo.cdn.hinet.net
 2, apple-tv-plus-press.apple.com
-2, apple.com.akadns.net
 2, appleworldwidedeveloper.hb-api.omtrdc.net
 2, appleworldwidedeveloper.sc.omtrdc.net
 2, appsgenaiserver-pa.clients.google.com
@@ -103,7 +102,6 @@ name = Proxy
 2, cloudaicompanion.googleapis.com
 2, cloudcode-pa.googleapis.com
 2, cloudsync-prod.s3.amazonaws.com
-2, configuration-lb.ls-apple.com.akadns.net
 2, copilot-proxy.githubusercontent.com
 2, copilot-telemetry-service.githubusercontent.com
 2, copilot-telemetry.githubusercontent.com
@@ -416,7 +414,6 @@ name = Proxy
 2, pubg1.battleye.com
 2, public-us-pingsx.api.clonoth.com
 2, publicca.googleapis.com
-2, push-apple.com.akadns.net
 2, pvr-hamivideo.cdn.hinet.net
 2, q676790b.pmhcjk.com
 2, qualcomm.sc.omtrdc.net
@@ -769,7 +766,6 @@ name = Proxy
 2, wwis-dubc1-vip97.adobe.com
 2, wwis-dubc1-vip98.adobe.com
 2, wwis-dubc1-vip99.adobe.com
-2, www-cdn.icloud.com.akadns.net
 2, www.microsoft.com
 2, www.quora.com.cdn.cloudflare.net
 2, xtls.github.io
@@ -2124,6 +2120,7 @@ name = Proxy
 2, alibabacloud.com.my
 2, alibabacloud.com.sg
 2, alibabacloud.com.tw
+2, alibabacloudsso.com
 2, alicloud.com
 2, alienware.ae
 2, alienware.at

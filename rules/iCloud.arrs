@@ -1,10 +1,9 @@
 name = iCloud
 # Source: ruleset/icloud.txt
-# Rules: 52
+# Rules: 53
 
-2, www-cdn.icloud.com.akadns.net
-2, applemx-icloud.com
-2, icloud-content.com
+2, icloudbox.net
+2, myicloud.net
 2, icloud-isupport.com
 2, icloud-sandbox.com
 2, icloud.ch
@@ -27,9 +26,9 @@ name = iCloud
 2, icloud.sk
 2, icloud.vn
 2, icloudads.net
-2, icloudbox.net
-2, icloudbrowser.net
+2, icloud-content.com
 2, icloude.com
+2, applemx-icloud.com
 2, icloudhome.com
 2, icloudmail.net
 2, icloudmusic.net
@@ -44,9 +43,11 @@ name = iCloud
 2, icloudsetup.com
 2, ios-icloud.com
 2, me.com
-2, myicloud.net
+2, icloudbrowser.net
 2, mylcloud.net
 2, wwwicloud.com
+2, icloud.com.akadns.net
+2, icloud.com.edgekey.net
 2, apple-icloud.cn
 2, appleicloud.cn
 2, icloud-apple.cn
