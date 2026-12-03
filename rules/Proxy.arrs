@@ -1,6 +1,6 @@
 name = Proxy
 # Source: ruleset/proxy.txt
-# Rules: 27290
+# Rules: 27292
 
 2, 1password.drift.click
 2, 3dns-1.adobe.com
@@ -24452,6 +24452,7 @@ name = Proxy
 2, viber.co
 2, viber.com
 2, viber.me
+2, vibes.ai
 2, victimsofcommunism.org
 2, vid.me
 2, vidble.com
@@ -26695,6 +26696,7 @@ name = Proxy
 2, yb-payment.ru
 2, yccdn.ru
 2, yclients.com
+2, yclients.ru
 2, ycombinator.com
 2, ydb.tech
 2, ydn.com.tw

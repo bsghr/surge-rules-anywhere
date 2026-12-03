@@ -1,7 +1,10 @@
 name = Direct-2
 # Source: ruleset/direct.txt
-# Rules: 10208
+# Rules: 10212
 
+2, xunwangba.com
+2, xunwei.tm
+2, xunweihc.com
 2, xunxi.com
 2, xunxiang.site
 2, xunxu.com
@@ -3717,6 +3720,7 @@ name = Direct-2
 2, yoyokko.com
 2, yoyoogo.com
 2, yoyosc.com
+2, yoyoticket.com
 2, yoyotown.com
 2, yoyou.com
 2, yoytang.com
