@@ -1,6 +1,6 @@
 name = Proxy
 # Source: ruleset/proxy.txt
-# Rules: 27292
+# Rules: 27293
 
 2, 1password.drift.click
 2, 3dns-1.adobe.com
@@ -18774,6 +18774,7 @@ name = Proxy
 2, paywb.com
 2, paywb.ru
 2, payypal.com
+2, payzonaecom.com
 2, pbabes.com
 2, pbjar1205.pro
 2, pbs.org
