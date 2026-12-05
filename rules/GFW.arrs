@@ -1,6 +1,6 @@
 name = GFW
 # Source: ruleset/gfw.txt
-# Rules: 4484
+# Rules: 4487
 
 2, 000webhost.com
 2, 0rz.tw
@@ -3089,6 +3089,7 @@ name = GFW
 2, pximg.net
 2, python.com.tw
 2, qbittorrent.org
+2, qgcmz.com
 2, qgirl.com.tw
 2, qi-gong.me
 2, qianbai.tw
@@ -4096,6 +4097,7 @@ name = GFW
 2, w-pool.com
 2, w3s.link
 2, waffle1999.com
+2, waifulabs.com
 2, wainao.me
 2, walletconnect.com
 2, walletconnect.org
@@ -4332,6 +4334,7 @@ name = GFW
 2, xn--noss43i.com
 2, xn--oiq.cc
 2, xn--p8j9a0d9c9a.xn--q9jyb4c
+2, xn--tiq30f9x7a5ym3tz.com
 2, xn--u2u927b.com
 2, xn--vuqv2cf7wzyig79c.com
 2, xnpool.com

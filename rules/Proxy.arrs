@@ -1,6 +1,6 @@
 name = Proxy
 # Source: ruleset/proxy.txt
-# Rules: 27293
+# Rules: 27298
 
 2, 1password.drift.click
 2, 3dns-1.adobe.com
@@ -18289,6 +18289,7 @@ name = Proxy
 2, open.firstory.me
 2, openai.com
 2, openai.org
+2, openaimerge.com
 2, openamt.com
 2, openapiplatform.com
 2, openapiservice.com
@@ -19936,6 +19937,7 @@ name = Proxy
 2, qcomgeo2.com
 2, qctconnect.com
 2, qdiehzz7.me
+2, qgcmz.com
 2, qgirl.com.tw
 2, qi-gong.me
 2, qianbai.tw
@@ -20992,6 +20994,7 @@ name = Proxy
 2, search.aol.com
 2, search.com
 2, search.xxx
+2, searchgpt.com
 2, searchlightpictures.com
 2, searx.me
 2, seasidestory.tokyo
@@ -25145,6 +25148,7 @@ name = Proxy
 2, waccas.com
 2, wadax.ne.jp
 2, waffle1999.com
+2, waifulabs.com
 2, waildberies.ru
 2, wainao.me
 2, waisongcha.com
@@ -26124,6 +26128,7 @@ name = Proxy
 2, xn--ruq8a011kt6y.xn--hxt814e
 2, xn--sgt856gbjl.cc
 2, xn--sjqr38j.com
+2, xn--tiq30f9x7a5ym3tz.com
 2, xn--tkry91n.com
 2, xn--u2u927b.com
 2, xn--ubt498knmf.com
