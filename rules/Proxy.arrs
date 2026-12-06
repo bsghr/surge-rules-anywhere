@@ -1,6 +1,6 @@
 name = Proxy
 # Source: ruleset/proxy.txt
-# Rules: 27298
+# Rules: 27304
 
 2, 1password.drift.click
 2, 3dns-1.adobe.com
@@ -5548,6 +5548,9 @@ name = Proxy
 2, bybit.biz
 2, bybit.cloud
 2, bybit.com
+2, bybit.eu
+2, bybit.kz
+2, bybit.org
 2, bybitglobal.com
 2, bycbe.com
 2, bycsi.com
@@ -9565,7 +9568,9 @@ name = Proxy
 2, fetlife.com
 2, ff.im
 2, ffacebook.com
+2, ffbbbdc6d3c353211fe2ba39c9f744cd.com
 2, ffddff.com
+2, ffe390afd658c19dcbf707e0597b846d.de
 2, fffdm.com
 2, fffucked.com
 2, fflick.com
@@ -25753,6 +25758,7 @@ name = Proxy
 2, wsjplus.com
 2, wsjshop.com
 2, wsjwine.com
+2, wsot2022.com
 2, wtfpass.com
 2, wtfpeople.com
 2, wtmobile.com
