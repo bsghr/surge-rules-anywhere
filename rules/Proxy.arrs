@@ -1,6 +1,6 @@
 name = Proxy
 # Source: ruleset/proxy.txt
-# Rules: 27304
+# Rules: 27303
 
 2, 1password.drift.click
 2, 3dns-1.adobe.com
@@ -337,12 +337,9 @@ name = Proxy
 2, ntdofifreepc-tgc.cdn.hinet.net
 2, ntdofifreetv-tgc.cdn.hinet.net
 2, ntdofifreevcpc-tgc.cdn.hinet.net
-2, ntp-b.nist.gov
-2, ntp-c.colorado.edu
-2, ntp-d.nist.gov
-2, ntp-wwv.nist.gov
 2, ntp.time.nl
 2, ntp.ubuntu.com
+2, ntp.ufe.cz
 2, ntp0.ntp-servers.net
 2, ntp1.ntp-servers.net
 2, ntp1.time.nl
@@ -539,6 +536,7 @@ name = Proxy
 2, statics-marketingsites-eas-ms-com.akamaized.net
 2, statics-marketingsites-eus-ms-com.akamaized.net
 2, statics-marketingsites-wcus-ms-com.akamaized.net
+2, stdtime.gov.hk
 2, steambroadcast.akamaized.net
 2, steamcdn-a.akamaihd.net
 2, steamcloudsweden.blob.core.windows.net
@@ -581,11 +579,16 @@ name = Proxy
 2, time.apple.com
 2, time.asia.apple.com
 2, time.aws.com
+2, time.chu.nrc.ca
 2, time.cloudflare.com
 2, time.euro.apple.com
 2, time.facebook.com
 2, time.google.com
+2, time.hko.hk
 2, time.nist.gov
+2, time.nrc.ca
+2, time.smg.gov.mo
+2, time.ufe.cz
 2, time.windows.com
 2, time1.facebook.com
 2, time1.google.com
@@ -630,11 +633,7 @@ name = Proxy
 2, ubistatic8-a.akamaihd.net
 2, ubistatic9-a.akamaihd.net
 2, ulrichsweb.serialssolutions.com
-2, ut1-time.colorado.edu
 2, ut1-wwv.nist.gov
-2, utcnist.colorado.edu
-2, utcnist2.colorado.edu
-2, utcnist3.colorado.edu
 2, uts-api.itunes.apple.com
 2, ve-dash-uk-live.akamaized.net
 2, ve-uhd-push-uk-live.akamaized.net
@@ -17843,7 +17842,6 @@ name = Proxy
 2, ntp.t.ring.gr.jp
 2, ntp.tohoku.ac.jp
 2, ntp.tut.ac.jp
-2, ntp.ufe.cz
 2, ntp0.ring.gr.jp
 2, ntp1.jst.mfeed.ad.jp
 2, ntp1.plala.or.jp
@@ -20058,6 +20056,8 @@ name = Proxy
 2, qwant.de
 2, qwant.fr
 2, qwant.it
+2, qwen.ai
+2, qwenlm.ai
 2, qysg.cc
 2, qysg7.buzz
 2, qysg8.buzz
@@ -23271,7 +23271,6 @@ name = Proxy
 2, time-messenger.ru
 2, time.com
 2, time.gov
-2, time.nrc.ca
 2, timefxapp.com
 2, timelinestoryteller.com
 2, timerbank.ru
