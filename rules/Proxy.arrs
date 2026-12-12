@@ -1,6 +1,6 @@
 name = Proxy
 # Source: ruleset/proxy.txt
-# Rules: 27303
+# Rules: 27304
 
 2, 1password.drift.click
 2, 3dns-1.adobe.com
@@ -5506,6 +5506,7 @@ name = Proxy
 2, buycheapbeatsdreuk.com
 2, buydrdrebeatbox.com
 2, buyfast-paysmart.net
+2, buygpt.pro
 2, buyingfacebooklikes.com
 2, buyitnow.com
 2, buyitnow.net

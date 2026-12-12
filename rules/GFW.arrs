@@ -1,6 +1,6 @@
 name = GFW
 # Source: ruleset/gfw.txt
-# Rules: 4487
+# Rules: 4489
 
 2, 000webhost.com
 2, 0rz.tw
@@ -612,6 +612,7 @@ name = GFW
 2, businessinsider.com
 2, businesstoday.com.tw
 2, busu.org
+2, buygpt.pro
 2, buzzorange.com
 2, buzzsprout.com
 2, bvpn.com
@@ -854,6 +855,7 @@ name = GFW
 2, codeskulptor.org
 2, cofacts.tw
 2, coffeemanga.to
+2, cohere.com
 2, coinbase.com
 2, coinbene.com
 2, coinex.com
